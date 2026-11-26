@@ -2,7 +2,7 @@
 
 **Nama:** Zaky 
 **NIM:** F1D02410143  
-**Kelas:** 5
+**Kelas:** C
 
 ## Deskripsi Proyek
 Aplikasi desktop Java Swing untuk manajemen inventaris produk yang mengintegrasikan operasi CRUD database MySQL menggunakan pola **Data Access Object (DAO)** serta pemrosesan asinkron menggunakan **Java Multithreading** agar antarmuka pengguna (GUI) tetap responsif (*non-blocking*).
